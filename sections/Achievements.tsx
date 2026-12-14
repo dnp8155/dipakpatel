@@ -6,7 +6,7 @@ import Reveal from "@/components/Reveal";
 import Counter from "@/components/Counter";
 
 const achievements = [
-  { icon: Package, label: "Projects Delivered", value: 120, suffix: "+" },
+  { icon: Package, label: "Projects Delivered", value: 20, suffix: "+" },
   { icon: GitCommit, label: "GitHub Contributions", value: 6400, suffix: "+" },
   { icon: Globe, label: "Open Source Projects", value: 14, suffix: "" },
   { icon: Medal, label: "Certifications", value: 9, suffix: "" },

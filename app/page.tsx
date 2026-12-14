@@ -7,7 +7,6 @@ import Education from "@/sections/Education";
 import Services from "@/sections/Services";
 import Achievements from "@/sections/Achievements";
 import Testimonials from "@/sections/Testimonials";
-import Blog from "@/sections/Blog";
 import GitHubActivity from "@/sections/GitHubActivity";
 import Contact from "@/sections/Contact";
 import Footer from "@/components/Footer";
@@ -24,7 +23,6 @@ export default function Home() {
       <Services />
       <Achievements />
       <Testimonials />
-      <Blog />
       <GitHubActivity />
       <Contact />
       <Footer />

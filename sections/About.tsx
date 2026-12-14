@@ -8,8 +8,8 @@ import Counter from "@/components/Counter";
 import { journey } from "@/data/experience";
 
 const stats = [
-  { label: "Years of Experience", value: 7, suffix: "+" },
-  { label: "Projects Delivered", value: 50, suffix: "+" },
+  { label: "Years of Experience", value: 3, suffix: "+" },
+  { label: "Projects Delivered", value: 20, suffix: "+" },
   { label: "Technologies Mastered", value: 12, suffix: "" },
   { label: "Client Satisfaction", value: 100, suffix: "%" },
 ];
