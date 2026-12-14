@@ -6,38 +6,45 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    title: "Full Stack Development",
-    description: "End-to-end web applications with modern stacks, from database to pixel-perfect UI.",
-    benefits: ["Type-safe codebases", "Scalable architecture", "95+ Lighthouse scores"],
+    title: "Web & App Development",
+    description:
+      "Modern websites, e-commerce storefronts, cross-platform mobile apps (Android/iOS), and UI/UX design built for speed.",
+    benefits: ["Custom web & mobile apps", "E-commerce & CMS platforms", "Pixel-perfect UI/UX"],
   },
   {
-    title: "AI Development",
-    description: "LLM-powered products: agents, RAG pipelines, copilots and intelligent automation.",
-    benefits: ["Production-grade reliability", "Cost-optimized inference", "Evaluation built in"],
+    title: "Custom Software, SaaS & ERP",
+    description:
+      "End-to-end CRM, ERP, GST/POS billing, and multi-tenant SaaS platforms tailored to your business workflow.",
+    benefits: ["Custom CRM & dashboards", "Billing, inventory & GST", "Launch-ready MVP engineering"],
   },
   {
-    title: "ERP Development",
-    description: "Custom ERP modules for inventory, finance, HR and production tailored to your workflow.",
-    benefits: ["Replace legacy tools", "Automate back office", "Own your data"],
+    title: "AI, Gen-AI & Automation",
+    description:
+      "Intelligent chatbots, workflow & approval automation, WhatsApp/email hooks, and IoT automation systems.",
+    benefits: ["AI agents & chatbots", "CRM & billing automation", "Save 100s of manual hours"],
   },
   {
-    title: "SaaS Development",
-    description: "Multi-tenant SaaS platforms with billing, auth, analytics and admin tooling included.",
-    benefits: ["Launch-ready in weeks", "Usage-based billing", "Enterprise security"],
+    title: "Cloud, DevOps & Security",
+    description:
+      "AWS/GCP/Azure infrastructure, CI/CD pipelines, database management, cybersecurity VAPT, and compliance audits.",
+    benefits: ["Cloud & DevOps pipelines", "VAPT & security hardening", "Hosting, SSL & email setup"],
   },
   {
-    title: "API Development",
-    description: "Robust REST and realtime APIs with OpenAPI docs, versioning and typed SDKs.",
-    benefits: ["Sub-100ms latency", "Generated client SDKs", "Battle-tested auth"],
+    title: "Data, BI & API Integrations",
+    description:
+      "Robust REST/realtime APIs connecting payments, ERP, CRM, and WhatsApp alongside live Power BI & Looker dashboards.",
+    benefits: ["Live KPI & BI dashboards", "Payment, ERP & CRM APIs", "ETL & data warehousing"],
   },
   {
-    title: "Automation Solutions",
-    description: "Workflow automation that connects your tools and removes repetitive manual work.",
-    benefits: ["Save 100s of hours", "AI-powered steps", "Full observability"],
+    title: "Digital Marketing & Growth",
+    description:
+      "Data-backed SEO, performance marketing (Google & Meta Ads), social media, branding, and conversion optimization.",
+    benefits: ["Global & local SEO", "Google & Meta Ads", "Branding & CRO audits"],
   },
   {
-    title: "Consulting",
-    description: "Architecture reviews, AI strategy and technical due diligence for teams and investors.",
-    benefits: ["Actionable roadmaps", "Risk assessment", "Hands-on pairing"],
+    title: "QA, Support & IT Consulting",
+    description:
+      "Manual & automated QA testing, ongoing application maintenance, IT infrastructure/AMC, and dedicated tech consulting.",
+    benefits: ["QA & automation testing", "24/7 app maintenance & AMC", "Architecture & tech consulting"],
   },
 ];
