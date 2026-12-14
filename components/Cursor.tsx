@@ -13,9 +13,9 @@ export default function Cursor() {
 
   useEffect(() => {
     if (window.matchMedia("(pointer: coarse)").matches) return;
-    setVisible(true);
 
     const move = (e: MouseEvent) => {
+      setVisible(true);
       // Offset slightly so the mouse tip matches standard cursor hotspot
       x.set(e.clientX);
       y.set(e.clientY);
