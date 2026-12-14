@@ -61,7 +61,7 @@ export default function Footer() {
       </div>
 
       <p className="pb-8 text-center text-xs text-zinc-600">
-        © {new Date().getFullYear()} Dipak Patel. Built with modern web tools.
+        © {new Date().getFullYear()} Dipak Patel.
       </p>
     </footer>
   );
