@@ -1,24 +1,22 @@
 "use client";
 
-import { Award, GitCommit, Globe, Medal, Package, Users } from "lucide-react";
+import { GitCommit, Globe, Medal, Package } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 import Reveal from "@/components/Reveal";
 import Counter from "@/components/Counter";
 
 const achievements = [
   { icon: Package, label: "Projects Delivered", value: 20, suffix: "+" },
-  { icon: GitCommit, label: "GitHub Contributions", value: 6400, suffix: "+" },
+  { icon: GitCommit, label: "GitHub Contributions", value: 50, suffix: "+" },
   { icon: Globe, label: "Open Source Projects", value: 14, suffix: "" },
-  { icon: Medal, label: "Certifications", value: 9, suffix: "" },
-  { icon: Award, label: "Awards & Nominations", value: 5, suffix: "" },
-  { icon: Users, label: "Community Talks", value: 18, suffix: "" },
+  { icon: Medal, label: "Certifications", value: 5, suffix: "+" },
 ];
 
 export default function Achievements() {
   return (
     <section id="achievements" className="section">
       <SectionHeading eyebrow="Achievements" title="Numbers That Tell a Story" />
-      <div className="grid grid-cols-2 gap-5 md:grid-cols-3 xl:grid-cols-6">
+      <div className="grid grid-cols-2 gap-5 md:grid-cols-4">
         {achievements.map((a, i) => (
           <Reveal key={a.label} delay={i * 0.07}>
             <div className="glass flex flex-col items-center p-6 text-center transition-shadow hover:glow">
