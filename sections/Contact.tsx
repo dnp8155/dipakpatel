@@ -2,16 +2,14 @@
 
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { CheckCircle2, Github, Linkedin, Mail, Phone, Send, Twitter } from "lucide-react";
+import { CheckCircle2, Mail, Send } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 import Reveal from "@/components/Reveal";
 
 type Errors = Partial<Record<"name" | "email" | "message", string>>;
 
 const contactLinks = [
-  { icon: Mail, label: "dipak.patel@example.com", href: "mailto:dipak.patel@example.com" },
-  { icon: Linkedin, label: "linkedin.com/in/dipakpatel", href: "https://linkedin.com" },
-  { icon: Github, label: "github.com/dipakpatel", href: "https://github.com" },
+  { icon: Mail, label: "dipakn8155@gmail.com", href: "mailto:dipakn8155@gmail.com" },
 ];
 
 export default function Contact() {
